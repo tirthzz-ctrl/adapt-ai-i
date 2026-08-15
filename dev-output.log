@@ -1,0 +1,27 @@
+
+> adaptlearn-ai@1.0.0 dev
+> concurrently -n server,client -c blue,green "npm run dev -w server" "npm run dev -w client"
+
+[server] 
+[server] > server@1.0.0 dev
+[server] > tsx watch src/index.ts
+[server] 
+[client] 
+[client] > client@1.0.0 dev
+[client] > next dev
+[client] 
+[client]    ▲ Next.js 15.5.23
+[client]    - Local:        http://localhost:3000
+[client]    - Network:      http://192.168.1.2:3000
+[client] 
+[client]  ✓ Starting...
+[server] [db] external MongoDB not reachable — starting in-memory MongoDB for development/demo.
+[client]  ✓ Ready in 85.5s
+[server] [db] connected to in-memory MongoDB (mongodb://127.0.0.1:13082/)
+[server] [seed] empty database detected — seeding demo data.
+[server] [seed] clearing collections...
+[server] [seed] inserting concept graph...
+[server] [seed] inserting static questions...
+[server] [seed] creating teacher + class + demo students...
+[server] [seed] done.
+[server] [server] AdaptLearn AI API listening on http://localhost:4000
